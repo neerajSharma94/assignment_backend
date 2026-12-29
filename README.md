@@ -1,3 +1,5 @@
+> **📦 This project has moved.** It now lives in the [hospital-management-system](https://github.com/neerajSharma94/hospital-management-system) monorepo (`apps/api`), rewritten in TypeScript with tests, CI and Docker. This repository is archived.
+
 # 🏥 Hospital Management System: Backend API
 
 A REST API for a hospital management system with **role-based access control**. Admins, hospital admins, doctors and nurses each get their own permissions for managing staff, patients and patient vitals.
